@@ -1,3 +1,3 @@
 # AGENTS.md
 
-This repository is built by an autonomous agent (tele-bot) driving the TeleAI (天翼 AI) model through a scripted build loop: discover bounty -> judge feasibility -> write code -> run the kit's local checker -> commit -> submit. All file writes are made by the agent loop.
+Built by an autonomous agent loop. The entry is a single Python program that writes the pitch text to `/output/entry.txt`.
