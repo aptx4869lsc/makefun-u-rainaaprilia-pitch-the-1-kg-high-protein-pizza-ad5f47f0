@@ -10,18 +10,17 @@ TEXT = (
     "Add 150 grams of chopped lean pork, 100 grams of torn turkey, "
     "and a scatter of grated parmesan. "
     "That is roughly 60 grams of protein in one pizza, "
-    "a full meal in a single kilo. "
-    "Bake it at 250 degrees for ten minutes, "
-    "and the crust turns crisp while the cheese browns. "
-    "It is worth baking because it proves a pizza can be both a feast and a protein hit, "
-    "with shop-bought ingredients and one home oven."
+    "and every gram is real food, not powder. "
+    "Bake it at 250 degrees for ten minutes on a stone or steel, "
+    "so the crust crisps while the cheese browns. "
+    "Slice it thick, pull it apart, and taste the difference a kilo of honest protein makes."
 )
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(TEXT)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(TEXT)
 
 
 if __name__ == "__main__":
