@@ -10,16 +10,17 @@ TEXT = (
     "Add 150 grams of chopped lean pork, 100 grams of torn turkey, "
     "and a scatter of grated parmesan. "
     "That is roughly 60 grams of protein in one pizza, "
-    "with a crisp, blistered crust, a sharp tomato sauce and plenty of cheese to make it worth baking. "
-    "A home oven, shop-bought ingredients, one mixing bowl and one baking tray: "
-    "a weeknight dinner that eats like a feast."
+    "a full meal in a single kilo. "
+    "Bake it at 250 degrees for ten minutes, "
+    "and the crust turns crisp while the cheese browns. "
+    "It is worth baking because it proves a pizza can be both a feast and a protein hit, "
+    "with shop-bought ingredients and one home oven."
 )
 
 
 def main() -> None:
-    out_dir = "/output"
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(TEXT)
 
 
