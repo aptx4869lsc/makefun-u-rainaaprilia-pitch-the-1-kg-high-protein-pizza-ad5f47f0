@@ -10,10 +10,9 @@ TEXT = (
     "Add 150 grams of chopped lean pork, 100 grams of torn turkey, "
     "and a scatter of grated parmesan. "
     "That is roughly 60 grams of protein in one pizza, "
-    "and every gram is real food, not powder. "
-    "Bake it at 250 degrees for ten minutes on a stone or steel, "
-    "so the crust crisps while the cheese browns. "
-    "Slice it thick, pull it apart, and taste the difference a kilo of honest protein makes."
+    "a meal you can hold in both hands. "
+    "Bake it at 250C for ten minutes, slice it hot, "
+    "and taste how a whole kilo can still be light, crisp and worth the oven."
 )
 
 
